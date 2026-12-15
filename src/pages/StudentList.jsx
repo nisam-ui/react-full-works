@@ -17,7 +17,7 @@ const StudentList = () => {
         e.preventDefault();
 
         if (!name.trim() || !course.trim()) {
-            alert("Please fill all fields");
+            alert("please fill the field");
             return;
         }
 
